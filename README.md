@@ -145,7 +145,7 @@ ctx.fillText("Gokul S.P - (26019369)", 225, 310);
 
 ## OUTPUT
 
-
+![Smiley Canvas Output](output_smiley.png)
 
 ## RESULT
 
