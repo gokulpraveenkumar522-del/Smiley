@@ -36,16 +36,14 @@ Full source code is located in [`smile/canvas_app/static/`](smile/canvas_app/sta
 
 ### `smiley.html`
 ```html
-<!DOCTYPE html>
 <html>
 <head>
-    <title>Smiley Canvas - Gokul S.P</title>
+    <title>SMILEY</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h2>Happy Smiley Face</h2>
-    <p>HTML5 Canvas Drawing</p>
-    <canvas id="smileyBox" width="450" height="350"></canvas>
+    <h2>SMILEY</h2>
+    <canvas id="myCanvas" width="400" height="350"></canvas>
     <script src="script.js"></script>
 </body>
 </html>
@@ -54,93 +52,58 @@ Full source code is located in [`smile/canvas_app/static/`](smile/canvas_app/sta
 ### `style.css`
 ```css
 body {
+    height: 100vh;
     margin: 0;
-    padding: 30px;
-    background-color: #eaf7f0;
-    font-family: "Trebuchet MS", Arial, sans-serif;
     display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
+    background: #f0f0f0;
 }
 
 h2 {
-    color: #1b5e20;
-    margin-bottom: 4px;
-}
-
-p {
-    color: #388e3c;
-    margin-top: 0;
-    margin-bottom: 18px;
-    font-size: 14px;
+    color: #333333;
+    font-family: Arial;
 }
 
 canvas {
-    background-color: #ffffff;
-    border: 4px dashed #2e7d32;
-    border-radius: 16px;
-    padding: 10px;
+    background: white;
+    border: 2px solid black;
 }
 ```
 
 ### `script.js`
 ```javascript
-var canvas = document.getElementById("smileyBox");
-var ctx = canvas.getContext("2d");
+const canvas = document.getElementById("myCanvas");
+const ctx = canvas.getContext("2d");
 
 ctx.beginPath();
-ctx.arc(225, 155, 100, 0, Math.PI * 2);
-ctx.fillStyle = "#ffd54f";
+ctx.arc(200, 150, 90, 0, Math.PI * 2);
+ctx.fillStyle = "yellow";
 ctx.fill();
-ctx.strokeStyle = "#795548";
+ctx.strokeStyle = "black";
+ctx.lineWidth = 3;
+ctx.stroke();
+
+ctx.beginPath();
+ctx.arc(165, 125, 10, 0, Math.PI * 2);
+ctx.fillStyle = "black";
+ctx.fill();
+
+ctx.beginPath();
+ctx.arc(235, 125, 10, 0, Math.PI * 2);
+ctx.fill();
+
+ctx.beginPath();
+ctx.arc(200, 155, 50, 0.15 * Math.PI, 0.85 * Math.PI);
+ctx.strokeStyle = "black";
 ctx.lineWidth = 4;
 ctx.stroke();
 
-ctx.beginPath();
-ctx.arc(162, 165, 14, 0, Math.PI * 2);
-ctx.fillStyle = "#ffab91";
-ctx.fill();
-
-ctx.beginPath();
-ctx.arc(288, 165, 14, 0, Math.PI * 2);
-ctx.fillStyle = "#ffab91";
-ctx.fill();
-
-ctx.beginPath();
-ctx.arc(185, 125, 12, 0, Math.PI * 2);
-ctx.fillStyle = "#3e2723";
-ctx.fill();
-
-ctx.beginPath();
-ctx.arc(181, 121, 4, 0, Math.PI * 2);
-ctx.fillStyle = "white";
-ctx.fill();
-
-ctx.beginPath();
-ctx.arc(265, 125, 12, 0, Math.PI * 2);
-ctx.fillStyle = "#3e2723";
-ctx.fill();
-
-ctx.beginPath();
-ctx.arc(261, 121, 4, 0, Math.PI * 2);
-ctx.fillStyle = "white";
-ctx.fill();
-
-ctx.beginPath();
-ctx.arc(225, 152, 7, 0, Math.PI * 2);
-ctx.fillStyle = "#e65100";
-ctx.fill();
-
-ctx.beginPath();
-ctx.arc(225, 162, 55, 0.2 * Math.PI, 0.8 * Math.PI);
-ctx.strokeStyle = "#5d4037";
-ctx.lineWidth = 5;
-ctx.stroke();
-
-ctx.font = "bold 18px Trebuchet MS";
-ctx.fillStyle = "#1b5e20";
+ctx.font = "18px Arial";
+ctx.fillStyle = "black";
 ctx.textAlign = "center";
-ctx.fillText("Gokul S.P - (26019369)", 225, 310);
+ctx.fillText("Gokul S.P - (26019369)", 200, 295);
 ```
 
 ## OUTPUT
