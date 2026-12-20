@@ -1,28 +1,19 @@
 body {
+    height: 100vh;
     margin: 0;
-    padding: 30px;
-    background-color: #eaf7f0;
-    font-family: "Trebuchet MS", Arial, sans-serif;
     display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
+    background: #f0f0f0;
 }
 
 h2 {
-    color: #1b5e20;
-    margin-bottom: 4px;
-}
-
-p {
-    color: #388e3c;
-    margin-top: 0;
-    margin-bottom: 18px;
-    font-size: 14px;
+    color: #333333;
+    font-family: Arial;
 }
 
 canvas {
-    background-color: #ffffff;
-    border: 4px dashed #2e7d32;
-    border-radius: 16px;
-    padding: 10px;
+    background: white;
+    border: 2px solid black;
 }
