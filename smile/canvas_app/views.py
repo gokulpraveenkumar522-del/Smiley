@@ -1,5 +1,5 @@
-from django.shortcuts import render
+from django.shortcuts import redirect
 
 
 def smiley_canvas(request):
-    return render(request, 'smiley.html')
+    return redirect('/static/smiley.html')
